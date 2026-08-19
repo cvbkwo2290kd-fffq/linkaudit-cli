@@ -1,0 +1,10 @@
+[project]
+name = "linkaudit-cli"
+version = "0.1.0"
+description = "Audit a tree for broken and absolute symlinks."
+authors = [{ name = "cvbkwo2290kd-fffq" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+linkaudit = "linkaudit:main"
